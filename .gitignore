@@ -1,0 +1,16 @@
+# Secrets and credentials: never commit
+*.token
+secrets/
+*.kubeconfig
+homelab.yaml
+*.age
+*.key
+
+# Nix build output
+result
+result-*
+.direnv/
+
+# Editor and OS noise
+.DS_Store
+*.swp
